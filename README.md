@@ -1,5 +1,5 @@
 # ModuCard System active backplane board
-![obraz](https://github.com/user-attachments/assets/79692844-bbd5-4769-88aa-ef009ccf8458)
+![obraz](board_photo.png)
 ## Project Status: **Finished**  
 **Design** ✅ — **Fabrication** ✅ — **Assembly** ✅ — **Bringup** ✅ — **Testing** ✅  
 ## Key technologies:
